@@ -245,3 +245,9 @@ textarea {
   }
 }
 
+body  {
+  background-color: darkslategrey;
+  font-family: "Dubai Light";
+h2 { color: #f8f4f4;
+  font: bold;
+}
